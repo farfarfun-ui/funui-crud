@@ -1,6 +1,6 @@
 {
   "name": "@farfarfun-ui/crud",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": false,
   "type": "module",
   "description": "Reusable CRUD UI primitives (ButtonOperation, CrudAddOrEdit, CrudDetailData, hooks, utilities) for Vue 3 + Element Plus (farfarfun-ui)",
@@ -60,7 +60,7 @@
     "vue": "^3.4.0"
   },
   "dependencies": {
-    "@farfarfun-ui/utils": "^0.1.4"
+    "@farfarfun-ui/utils": "^0.1.5"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
